@@ -2,11 +2,11 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
--   [Overview](#overview)
--   [Installation](#installation)
--   [Usage](#usage)
--   [Copyright and license](#copyright-and-license)
--   [Contributing](#contributing)
+- [Overview](#overview)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Copyright and license](#copyright-and-license)
+- [Contributing](#contributing)
 
 # Overview
 
@@ -72,9 +72,9 @@ with vignettes for all `NVIverse` packages except
 
 To install `NVIcheckmate` you will need:
 
--   R version &gt; 4.1.0
--   R package `remotes`
--   Rtools version 4.0, 4.2, 4.3, 4.4 or 4.5 depending on R version
+- R version &gt; 4.1.0
+- R package `remotes`
+- Rtools version 4.0, 4.2, 4.3, 4.4 or 4.5 depending on R version
 
 First install and attach the `remotes` package.
 
@@ -139,8 +139,8 @@ Consult the vignettes for task-oriented help.
 
 Vignettes in package `NVIcheckmate`:
 
--   Contribute to NVIcheckmate (html)  
--   NVIcheckmate reference manual (pdf)
+- Contribute to NVIcheckmate (html)  
+- NVIcheckmate reference manual (pdf)
 
 ##### NEWS
 
@@ -152,7 +152,7 @@ for information on new features, bug fixes and other changes.
 
 #### NVIcheckmate
 
-Copyright (c) 2021 - 2025 Norwegian Veterinary Institute.  
+Copyright (c) 2021 - 2026 Norwegian Veterinary Institute.  
 Licensed under the BSD\_3\_clause License. See
 [License](https://github.com/NorwegianVeterinaryInstitute/NVIcheckmate/blob/main/LICENSE)
 for details.
