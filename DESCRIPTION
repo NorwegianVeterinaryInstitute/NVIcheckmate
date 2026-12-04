@@ -1,7 +1,7 @@
 Package: NVIcheckmate
 Title: Extension of checkmate with argument checking adapted for NVIverse
-Version: 0.8.1
-Date: 2025-12-08
+Version: 0.8.1.9000
+Date: 2026-##-##
 Authors@R: 
     c(person(given = "Petter",
            family = "Hopp",
@@ -31,7 +31,6 @@ Imports:
     DBI,
     keyring
 Roxygen: list(markdown = FALSE)
-RoxygenNote: 7.3.3
 Suggests: 
     covr,
     desc,
@@ -61,6 +60,7 @@ Collate:
     'assert_integer.R'
     'assert_integerish.R'
     'assert_names.R'
+    'assert_string.R'
     'check_choice_character.R'
     'check_credentials.R'
     'check_non_null.R'
@@ -71,3 +71,4 @@ Collate:
     'makeWarningFunction.R'
     'match_arg.R'
 VignetteBuilder: knitr, R.rsp
+Config/roxygen2/version: 8.0.0
