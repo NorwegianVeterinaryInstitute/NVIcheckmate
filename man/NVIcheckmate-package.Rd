@@ -21,6 +21,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Petter Hopp \email{Petter.Hopp@vetinst.no} (\href{https://orcid.org/0000-0002-8695-0378}{ORCID})
   \item Michel Lang \email{michellang@gmail.com} (Creator and copyright holder of the package checkmate from which some code is imported) [copyright holder]
 }
 
