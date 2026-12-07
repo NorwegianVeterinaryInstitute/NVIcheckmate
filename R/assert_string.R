@@ -17,7 +17,8 @@
 #'
 #' @description
 #' #' A string is defined as a scalar character vector.
-#' To check for vectors of arbitrary length, see \code{\link{checkCharacter}}.
+#' To check for vectors of arbitrary length, see
+#' \ifelse{html}{\code{\link[checkmate:checkCharacter]{checkmate::checkCharacter}}}{\code{checkmate::checkCharacter}}
 #'
 #' @templateVar fn Integer
 #' @template x
@@ -55,12 +56,12 @@
 #'  All non-missing elements of \code{x} must contain this substring.
 #' @param ignore.case [\code{logical(1)}]\cr
 #'  See \code{\link[base:grep]{grepl}}. Default is \code{FALSE}.
-#' @template sorted
-#' @param names [\code{character(1)}]\cr
-#'     Check for names. See \code{\link[checkmate:checkNamed]{check_named}} for possible values.
-#'     Default is \dQuote{any} which performs no check at all.
-#'     Note that you can use \code{\link[checkmate:checkSubset]{check_subset}} to check for a specific set of names.
-#' @template typed.missing
+# #' @template sorted
+# #' @param names [\code{character(1)}]\cr
+# #'     Check for names. See \code{\link[checkmate:checkNamed]{check_named}} for possible values.
+# #'     Default is \dQuote{any} which performs no check at all.
+# #'     Note that you can use \code{\link[checkmate:checkSubset]{check_subset}} to check for a specific set of names.
+# #' @template typed.missing
 #' @template assert
 #'
 

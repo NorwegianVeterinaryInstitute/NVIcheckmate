@@ -60,20 +60,6 @@ Extra information to be appended to the standard error message in assertions.}
 
 \item{add}{[\code{AssertCollection}]\cr
 Collection to store assertions. See \code{\link[checkmate]{AssertCollection}}.}
-
-\item{sorted}{[\code{logical(1)}]\cr
-Elements must be sorted in ascending order. Missing values are ignored.}
-
-\item{names}{[\code{character(1)}]\cr
-Check for names. See \code{\link[checkmate:checkNamed]{check_named}} for possible values.
-Default is \dQuote{any} which performs no check at all.
-Note that you can use \code{\link[checkmate:checkSubset]{check_subset}} to check for a specific set of names.}
-
-\item{typed.missing}{[\code{logical(1)}]\cr
-If set to \code{FALSE} (default), all types of missing values (\code{NA}, \code{NA_integer_},
-\code{NA_real_}, \code{NA_character_} or \code{NA_character_}) as well as empty vectors are allowed
-while type-checking atomic input.
-Set to \code{TRUE} to enable strict type checking.}
 }
 \value{
 Depending on the function prefix:\cr
@@ -91,7 +77,8 @@ If the check is successful, the function
 }
 \description{
 #' A string is defined as a scalar character vector.
-To check for vectors of arbitrary length, see \code{\link{checkCharacter}}.
+To check for vectors of arbitrary length, see
+\ifelse{html}{\code{\link[checkmate:checkCharacter]{checkmate::checkCharacter}}}{\code{checkmate::checkCharacter}}
 }
 \details{
 This function does not distinguish between
