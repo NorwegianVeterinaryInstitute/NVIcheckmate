@@ -12,9 +12,9 @@ mstop = function(msg, ..., call. = NULL) {
   stop(simpleError(sprintf(msg, ...), call.))
 }
 
-mwarn = function(msg, ..., call. = NULL) {
-  warning(simpleWarning(sprintf(msg, ...), call.))
-}
+# mwarn = function(msg, ..., call. = NULL) {
+#   warning(simpleWarning(sprintf(msg, ...), call.))
+# }
 
 # "%and%" = function(lhs, rhs) {
 #   if (isTRUE(lhs)) rhs else lhs

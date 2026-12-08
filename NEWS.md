@@ -1,3 +1,25 @@
+# NVIcheckmate 0.8.1.9000 - (2026-##-##)
+
+## New features:
+
+-
+
+
+## Bug fixes:
+
+-
+
+
+## Other changes:
+
+-
+
+
+## BREAKING CHANGES:
+
+-
+
+
 # NVIcheckmate 0.8.1 - (2025-12-08)
 
 ## New features:

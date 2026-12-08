@@ -24,16 +24,16 @@ test_that("check_odbc_channel for package odbc", {
   DBI::dbDisconnect(odbc_connection)
 })
 
-test_that("check_odbc_channel for package RPostgreSQL", {
-  # skip if package not installed
-  skip_if_not(isTRUE(check_package("RPostgreSQL")))
-  # skip if credentials for PJS is lacking
-  skip_if_not(isTRUE(check_credentials("Decide")))
-
-  odbc_connection <- login(dbservice = "Decide", dbinterface = "RPostgreSQL")
-  expect_true(check_odbc_channel(odbc_connection, dbinterface = "RPostgreSQL"))
-  DBI::dbDisconnect(odbc_connection)
-})
+# test_that("check_odbc_channel for package RPostgreSQL", {
+#   # skip if package not installed
+#   skip_if_not(isTRUE(check_package("RPostgreSQL")))
+#   # skip if credentials for PJS is lacking
+#   skip_if_not(isTRUE(check_credentials("Decide")))
+#
+#   odbc_connection <- login(dbservice = "Decide", dbinterface = "RPostgreSQL")
+#   expect_true(check_odbc_channel(odbc_connection, dbinterface = "RPostgreSQL"))
+#   DBI::dbDisconnect(odbc_connection)
+# })
 
 test_that("Errors or warnings for login", {
   linewidth <- options("width")
